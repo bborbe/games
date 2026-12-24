@@ -65,4 +65,12 @@ window.GAMES = [
     source: "https://github.com/bborbe/driftline",
     thumb: "thumbs/driftline.png",
   },
+  {
+    id: "echo-sky-run",
+    name: "Echo Sky Run",
+    description: "Leave a ghost of yourself in mid-air and jump on it — a pixel platformer with a fox.",
+    play: "https://bborbe.github.io/echo-sky-run/",
+    source: "https://github.com/bborbe/echo-sky-run",
+    thumb: "thumbs/echo-sky-run.png",
+  },
 ];
